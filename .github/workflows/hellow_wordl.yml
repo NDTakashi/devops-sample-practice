@@ -1,0 +1,11 @@
+name: "Hellow-World printn after evry push"
+on:
+  push:
+    branches: master
+
+jobs:
+  hellow-world:
+    runs-on: ubuntu latest
+    steps:
+      - name: "print hellow world"
+      - run: echo "hellow world"
