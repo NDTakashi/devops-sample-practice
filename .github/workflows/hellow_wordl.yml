@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "print hellow world"
-        runs: echo "hellow world"
+        run: echo "hellow world"
